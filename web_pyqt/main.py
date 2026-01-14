@@ -18,7 +18,7 @@ class WebViewWidget(QWidget):
 
     def initUI(self):
         # 设置窗口标题
-        self.setWindowTitle('XFuzz模糊测试平台')
+        self.setWindowTitle('百度一下-你就知道')
 
         # 创建布局
         layout = QVBoxLayout()
